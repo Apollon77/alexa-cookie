@@ -57,6 +57,7 @@ Thank you for that work.
 ## Changelog:
 ### __WORK IN PROGRESS__
 * (reloxx13) Prevent Amazon CSP from upgrading HTTP login proxy requests to HTTPS
+* (fkhr79, Apollon77) Read the stored device data from `formerDataStorePath` when it is set
 * (Apollon77) Update dependencies
 
 ### 5.0.6 (2026-08-15)
