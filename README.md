@@ -59,6 +59,7 @@ Thank you for that work.
 * (reloxx13) Prevent Amazon CSP from upgrading HTTP login proxy requests to HTTPS
 * (fkhr79, Apollon77) Read the stored device data from `formerDataStorePath` when it is set
 * (Apollon77) Update dependencies
+* (fkhr79) Return an error when no CSRF token can be found
 
 ### 5.0.6 (2026-08-15)
 * (GiacomoCa) Do not replace amazon URLs inside parameters to prevent redirect and rewrite issues; Fixes 404 errors during 2FA
