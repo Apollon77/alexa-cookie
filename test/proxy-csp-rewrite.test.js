@@ -93,15 +93,16 @@ try {
     });
 
     const cases = [
-        ['upgrade-insecure-requests;report-uri https://metrics.media-amazon.com/', ';report-uri https://metrics.media-amazon.com/'],
-        ["default-src 'self'; upgrade-insecure-requests; frame-ancestors 'none'", "default-src 'self';; frame-ancestors 'none'"],
-        ["frame-ancestors 'none'; UPGRADE-INSECURE-REQUESTS ", "frame-ancestors 'none';"],
-        ['upgrade-insecure-requests', ''],
-        ["frame-ancestors 'none', upgrade-insecure-requests", "frame-ancestors 'none',"],
-        ["upgrade-insecure-requests, frame-ancestors 'none'", ", frame-ancestors 'none'"],
-        ["default-src 'self'; upgrade-insecure-requests, frame-ancestors 'none'", "default-src 'self';, frame-ancestors 'none'"],
-        ["frame-ancestors 'none', UPGRADE-INSECURE-REQUESTS ; report-uri /report", "frame-ancestors 'none',; report-uri /report"],
-        ['upgrade-insecure-requests, upgrade-insecure-requests; upgrade-insecure-requests', ',;'],
+        ['upgrade-insecure-requests;report-uri https://metrics.media-amazon.com/', 'report-uri https://metrics.media-amazon.com/'],
+        ["default-src 'self'; upgrade-insecure-requests; frame-ancestors 'none'", "default-src 'self'; frame-ancestors 'none'"],
+        ["frame-ancestors 'none'; UPGRADE-INSECURE-REQUESTS ", "frame-ancestors 'none'"],
+        ['upgrade-insecure-requests', undefined],
+        ['upgrade-insecure-requests 1; report-uri /report', 'report-uri /report'],
+        ["frame-ancestors 'none', upgrade-insecure-requests", "frame-ancestors 'none'"],
+        ["upgrade-insecure-requests, frame-ancestors 'none'", "frame-ancestors 'none'"],
+        ["default-src 'self'; upgrade-insecure-requests, frame-ancestors 'none'", "default-src 'self', frame-ancestors 'none'"],
+        ["frame-ancestors 'none', UPGRADE-INSECURE-REQUESTS ; report-uri /report", "frame-ancestors 'none', report-uri /report"],
+        ['upgrade-insecure-requests, upgrade-insecure-requests; upgrade-insecure-requests', undefined],
         ['report-uri /upgrade-insecure-requests, default-src https:', 'report-uri /upgrade-insecure-requests, default-src https:'],
         ["frame-ancestors 'none';", "frame-ancestors 'none';"],
         ['report-uri /upgrade-insecure-requests', 'report-uri /upgrade-insecure-requests'],
@@ -123,7 +124,7 @@ try {
                 assert.strictEqual(headers['content-security-policy'], expected);
                 assert.strictEqual(headers['content-security-policy-report-only'], 'upgrade-insecure-requests; report-uri /report');
                 assert.strictEqual(headers['content-type'], 'text/html');
-                if (policy === undefined) {
+                if (expected === undefined) {
                     assert.ok(!Object.prototype.hasOwnProperty.call(headers, 'content-security-policy'));
                 }
             });
