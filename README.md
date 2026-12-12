@@ -55,7 +55,7 @@ Partly based on [Amazon Alexa Remote Control](http://blog.loetzimmer.de/2017/10/
 Thank you for that work.
 
 ## Changelog:
-### __WORK IN PROGRESS__
+### 5.0.7 (2026-12-12)
 * (reloxx13) Prevent Amazon CSP from upgrading HTTP login proxy requests to HTTPS
 * (fkhr79, Apollon77) Read the stored device data from `formerDataStorePath` when it is set
 * (Apollon77) Update dependencies
