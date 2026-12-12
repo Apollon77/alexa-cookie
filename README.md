@@ -55,7 +55,7 @@ Partly based on [Amazon Alexa Remote Control](http://blog.loetzimmer.de/2017/10/
 Thank you for that work.
 
 ## Changelog:
-### 5.0.7 (WIP)
+### __WORK IN PROGRESS__
 * (Apollon77) Update dependencies
 
 ### 5.0.6 (2026-08-15)
