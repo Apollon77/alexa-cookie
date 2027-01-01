@@ -23,7 +23,7 @@
   "dependencies": {
     "cookie": "^0.7.2",
     "express": "^4.22.3",
-    "http-proxy-middleware": "^2.0.12",
+    "http-proxy-middleware": "^4.2.2",
     "http-proxy-response-rewrite": "^0.0.1",
     "https": "^1.0.0",
     "querystring": "^0.2.1"
