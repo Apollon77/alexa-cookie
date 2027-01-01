@@ -21,7 +21,7 @@
     "layla.amazon.de"
   ],
   "dependencies": {
-    "cookie": "^0.7.2",
+    "cookie": "^2.0.2",
     "express": "^4.22.3",
     "http-proxy-middleware": "^2.0.12",
     "http-proxy-response-rewrite": "^0.0.1",
